@@ -1,0 +1,11 @@
+{
+  "name": "web-socket-subscriber-mock-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "socket.io-client": "1.7.2"
+  }
+}
